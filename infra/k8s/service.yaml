@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hopeful-aarav-8267610dba-srv
+spec:
+  selector:
+    app: hopeful-aarav-8267610dba
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
